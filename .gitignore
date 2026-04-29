@@ -1,0 +1,6 @@
+obj_dir/
+build/
+host/tlk
+*.o
+*.log
+*.jou
